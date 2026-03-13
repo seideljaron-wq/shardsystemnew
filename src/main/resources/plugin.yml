@@ -1,0 +1,34 @@
+name: ShardSystem
+version: '${project.version}'
+main: dev.shardsystem.ShardSystem
+api-version: '1.20'
+description: A custom shard currency plugin
+
+authors: [ShardSystem]
+
+softdepend:
+  - PlaceholderAPI
+
+permissions:
+  shards.admin:
+    description: Allows managing shard admins
+    default: op
+  shards.give:
+    description: Allows giving shards to players
+    default: op
+  shards.shop.manage:
+    description: Allows managing the shard shop
+    default: op
+
+commands:
+  shard-admin:
+    description: Manage shard admins
+    usage: /shard-admin <add|remove> <player>
+    permission: shards.admin
+  shard-give:
+    description: Give shards to a player
+    usage: /shard-give <player> <amount>
+    permission: shards.give
+  shardshop:
+    description: Open the shard shop
+    usage: /shardshop [sell <price>|delete]

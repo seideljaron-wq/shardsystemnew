@@ -1,0 +1,8 @@
+# ShardSystem Configuration
+admins: []
+
+# Discord Webhook URL for logging shard events
+discord-webhook-url: "YOUR_WEBHOOK_URL_HERE"
+
+shop:
+  items: []
